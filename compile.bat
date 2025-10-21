@@ -1,0 +1,1 @@
+gcc -shared click.c -o click.dll -luser32 -lkernel32 -O3  

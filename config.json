@@ -1,0 +1,13 @@
+{
+    "left_hotkey": "Z",
+    "right_hotkey": "X",
+    "left_cps": 10,
+    "right_cps": 10,
+    "left_toggle": false,
+    "right_toggle": false,
+    "show_floating_window": true,
+    "floating_window_position": {
+        "x": 0,
+        "y": 10
+    }
+}
